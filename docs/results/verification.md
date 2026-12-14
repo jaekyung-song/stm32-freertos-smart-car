@@ -11,7 +11,33 @@ The original submitted `auto.c` and `manual.c` were compiled with GCC 14.2.0 usi
 
 Tests cover stop/check/forward/turn transitions, 25/10 cm boundary conditions, direction retention, 300 ms turn timing logic, freshness boundary, qualified 401 cm no-echo fallback, PWM, X/Y timeout and parser validity. M05 explicitly checks the existing behavior that RUN remains active without X/Y; it is not a safety certification.
 
-No new MCU target build or hardware test is claimed. No measured scheduling latency or stopping distance is claimed.
+The host tests do not reproduce MCU peripherals or FreeRTOS scheduling. No measured scheduling latency or stopping distance is claimed.
+
+## STM32 target clean build — 2026-12-14
+
+The portfolio author imported the repository package into a dedicated STM32CubeIDE workspace and ran Project → Clean with immediate build. The supplied CDT Build Console screenshot confirms successful compilation and linking (Debug configuration, Cortex-M4 target).
+
+| Item | Result |
+| --- | --- |
+| Build status | Build Finished |
+| Errors / warnings | 0 / 0 |
+| Build duration | 4.470 s |
+| ELF | `20261113_RTOS_Car_Auto_Manual.elf` |
+| text | 40,984 bytes |
+| data | 104 bytes |
+| bss | 18,896 bytes |
+| Section total (dec / hex) | 59,984 / ea50 |
+
+Console evidence (transcribed from the author's screenshot):
+
+```text
+Finished building target: 20261113_RTOS_Car_Auto_Manual.elf
+   text    data     bss     dec     hex
+  40984     104   18896   59984    ea50
+11:27:43 Build Finished. 0 errors, 0 warnings. (took 4s.470ms)
+```
+
+This is a new target build, not a new hardware execution test. The section total is not the ELF file size or measured runtime memory use. The original firmware source in the repository is unchanged.
 
 ## Historical demonstration — November 2026
 
