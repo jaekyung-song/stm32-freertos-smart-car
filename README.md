@@ -21,7 +21,7 @@
 
 [자동 주행 트랙](docs/videos/auto-demo.mp4) · [수동 조이스틱](docs/videos/manual-joystick.mp4) · [수동 방향키](docs/videos/manual-keys.mp4)
 
-11월 팀 프로젝트 시연 기록입니다. 영상은 저장소 검토용 무음 압축본이며, 거리 오차나 응답 시간의 정량 계측 자료는 아닙니다.
+11월 팀 프로젝트 시연 기록입니다. 최종 발표자료에 포함된 영상 원본을 재인코딩 없이 제공하며, 거리 오차나 응답 시간의 정량 계측 자료는 아닙니다.
 
 ## 2. Contribution
 
