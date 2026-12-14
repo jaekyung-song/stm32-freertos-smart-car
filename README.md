@@ -128,7 +128,19 @@ Bluetooth UART 수신 ISR은 바이트를 큐로 전달하고 CommTask에서 `X`
 | 수동 조종 서비스 | **7/7 PASS** | PC 단위 테스트: PWM 계산, X/Y 타임아웃, 명령 해석 |
 | 자동 / 수동 실물 주행 | 영상 확인 | 11월 기존 시연 3종 |
 | 원본 보존 | **179/179 일치** | 제출본에서 선별한 파일 SHA-256 |
-| 전체 MCU 재빌드 | 미수행 | STM32CubeIDE 환경에서 별도 확인 필요 |
+| 전체 MCU 재빌드 | **PASS · 0 errors / 0 warnings** | 12월 14일 STM32CubeIDE Clean Build, ELF 생성 |
+
+### STM32CubeIDE 재빌드 · 2026.12.14
+
+GitHub 등록용 프로젝트를 별도 작업 공간에 가져와 Clean Build를 수행했습니다. 기존 펌웨어 소스를 수정하거나 CubeMX 코드를 재생성하지 않고 ELF 생성까지 완료했습니다.
+
+| ELF 섹션 | 크기 (bytes) |
+| --- | ---: |
+| text | 40,984 |
+| data | 104 |
+| bss | 18,896 |
+
+빌드 콘솔: **0 errors, 0 warnings** · 4.470초. 이번 검증은 컴파일·링크까지이며, 새 펌웨어의 실물 주행 재검증은 수행하지 않았습니다.
 
 [테스트 실행 코드](tests/) · [실행 로그](docs/results/host-tests.txt) · [검증 범위](docs/results/verification.md)
 
