@@ -14,7 +14,7 @@
 5. Confirm compiler/linker output before connecting hardware. Do not regenerate CubeMX code unless necessary.
 6. To program hardware, verify wiring, power and common ground, suitable signal levels and motor direction first. Test with wheels lifted before track testing.
 
-The original submission contains prior build output; this package omits it. A new STM32 target build has not been run.
+The original submission contains prior build output; this package omits it. On 2026-12-14 the repository package was imported into a separate STM32CubeIDE workspace and successfully clean-built: 0 errors, 0 warnings, ELF generated. See [verification record](results/verification.md#stm32-target-clean-build--2026-12-14). No new hardware programming or track test was performed.
 
 ## Pin map (final logical mapping)
 
