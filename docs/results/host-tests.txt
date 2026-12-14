@@ -1,0 +1,25 @@
+PASS A01 boot STOP
+PASS A02 start enters CHECK
+PASS A03 old samples cannot resume
+PASS A04 clear distances resume FORWARD
+PASS A05 front 25 cm enters CHECK
+PASS A06 wider left chosen
+PASS A07 turn persists at 299 ms
+PASS A08 turn ends at 300 ms
+PASS A09 retained direction despite wider right
+PASS A10 clear path resets turn direction
+PASS A11 left 10 cm enters CHECK
+PASS A12 right 10 cm enters CHECK
+PASS A13 stale samples stop forward
+PASS A14 qualified no echo uses 401 cm
+PASS A15 no prior valid sample rejected
+PASS A16 valid age boundary 350/351 ms
+PASS A17 start-stop toggle stops
+PASS M01 reset zero PWM
+PASS M02 full throttle 999
+PASS M03 steering reverses inner motor
+PASS M04 X/Y timeout >500 ms
+PASS M05 RUN persists without X/Y
+PASS M06 key mode left spin
+PASS M07 parser accepts valid and rejects invalid
+TOTAL 24/24 PASS

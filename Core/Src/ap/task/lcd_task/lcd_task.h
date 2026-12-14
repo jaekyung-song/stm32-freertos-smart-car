@@ -1,0 +1,12 @@
+/*
+ * lcd_task.h
+ *
+ *  Created on: 2026. 11. 15.
+ *      Author: moly
+ */
+
+#ifndef SRC_AP_TASK_LCD_TASK_LCD_TASK_H_
+#define SRC_AP_TASK_LCD_TASK_LCD_TASK_H_
+
+void lcd_task(void const *argument);
+#endif /* SRC_AP_TASK_LCD_TASK_LCD_TASK_H_ */
