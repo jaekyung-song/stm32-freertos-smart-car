@@ -59,7 +59,7 @@ flowchart TD
 
 | Task | 동작 및 역할 |
 | --- | --- |
-| SensorTask (`defaultTask`) | 센서별 약 60 ms 측정 간격, 거리 및 상태 저장 |
+| SensorTask (`defaultTask`) | 다음 초음파 트리거까지 최소 60 ms 간격 유지, 거리 및 상태 저장 |
 | ButtonTask | 10 ms 간격 버튼 확인 |
 | CommTask | UART 수신 큐 기반 명령 조립 및 해석 |
 | MotorTask | 버튼 큐 최대 10 ms 대기 후 제어, 모터 출력 통합 |
@@ -90,8 +90,8 @@ stateDiagram-v2
     STOP --> CHECK: Start
     CHECK --> FORWARD: Fresh samples and clear
     FORWARD --> CHECK: Obstacle or invalid sample
-    CHECK --> LEFT: Choose or retain left
-    CHECK --> RIGHT: Choose or retain right
+    CHECK --> LEFT: Fresh samples, obstacle, left selected
+    CHECK --> RIGHT: Fresh samples, obstacle, right selected
     LEFT --> CHECK: 300 ms
     RIGHT --> CHECK: 300 ms
     CHECK --> STOP: Stop request
@@ -102,7 +102,7 @@ stateDiagram-v2
 
 | 조건 | 설정 |
 | --- | --- |
-| 센서 순서 | 중앙 → 좌 → 중앙 → 우 |
+| 센서 순서 | 중앙 → 좌 → 중앙 → 우 (트리거 간격 최소 60 ms) |
 | 정면 / 측면 정지 | ≤25 cm / ≤10 cm |
 | 직진 재개 | 정면 >25 cm, 좌우 각각 >10 cm, 정지 이후 측정된 유효값 |
 | 회전 | 300 ms 제자리 회전 후 CHECK |
@@ -112,7 +112,7 @@ stateDiagram-v2
 > **핵심 설계 판단 — 회피 방향 유지**  
 > 장애물 앞에서 좌우 회피 방향이 반복적으로 바뀌는 문제를 해결하기 위해 처음 선택한 방향을 직진 재개까지 유지합니다. 300 ms 회전 후 정지하고 새로 측정된 거리로 판단합니다.
 
-정상 측정 이력이 있는 센서가 3회 연속 무응답이면 401 cm 대체값을 사용합니다. 모든 무응답이 안전 정지로 이어지는 것은 아닙니다.
+정상 측정 이력이 있는 센서에서 ECHO가 Low인 무응답이 3회 연속 확인되고 데이터가 유효 시간 이내라면 401 cm 대체값을 사용합니다. 모든 무응답이 안전 정지로 이어지는 것은 아닙니다.
 
 ### Manual drive & integration — 팀원 및 공동 통합
 
