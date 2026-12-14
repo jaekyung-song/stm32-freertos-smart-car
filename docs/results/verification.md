@@ -41,7 +41,7 @@ This is a new target build, not a new hardware execution test. The section total
 
 ## Historical demonstration — November 2026
 
-Three existing edited team videos show real vehicle operation: [auto](../videos/auto-demo.mp4), [joystick](../videos/manual-joystick.mp4), [keys](../videos/manual-keys.mp4). Durations approximately 24.87 s, 18.74 s, 30.30 s. Muted downscaled copies were made for review. These are historical records rather than new controlled test runs.
+Three existing edited team videos show real vehicle operation: [auto](../videos/auto-demo.mp4), [joystick](../videos/manual-joystick.mp4), [keys](../videos/manual-keys.mp4). Durations approximately 24.87 s, 18.74 s, 30.30 s. The repository contains the original video files extracted from the final presentation without re-encoding. These are historical records rather than new controlled test runs.
 
 ## Technical scope
 
