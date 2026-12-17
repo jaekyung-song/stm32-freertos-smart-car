@@ -19,7 +19,7 @@
 
 **핵심 코드:** [자동 주행 FSM](Core/Src/service/auto/auto.c) · [센서 태스크](Core/Src/ap/task/sensor_task/sensor_task.c) · [모터 제어](Core/Src/ap/task/motor_control_task/motor_control_task.c)
 
-**Notion:** [프로젝트 상세 및 PDF](https://app.notion.com/p/4315d7e0a4f081db81f5d57d8b3ff25f) · [전체 포트폴리오](https://app.notion.com/p/4315d7e0a4f0806fae59e16c27ac04a9)  
+**Notion:** [프로젝트 상세 및 PDF](https://slender-abacus-67e.notion.site/4315d7e0a4f081db81f5d57d8b3ff25f) · [전체 포트폴리오](https://slender-abacus-67e.notion.site/Engineering-Portfolio-4315d7e0a4f0806fae59e16c27ac04a9)  
 **검증 자료:** [상세 기록](docs/results/verification.md) · [빌드 가이드](docs/build.md)
 
 ## 1. Demo
