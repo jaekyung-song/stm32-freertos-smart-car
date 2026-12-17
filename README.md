@@ -15,6 +15,13 @@
 | **5 Tasks / 3 Queues** | **17/17 PASS** | **7/7 PASS** |
 | 최종 제출 코드 | PC 단위 테스트 | PC 단위 테스트 |
 
+**핵심 설계 판단:** 회피 방향 유지와 회전 후 새 센서값 확인으로 자동 주행 FSM을 구성하고 MotorTask에서 출력을 통합.
+
+**핵심 코드:** [자동 주행 FSM](Core/Src/service/auto/auto.c) · [센서 태스크](Core/Src/ap/task/sensor_task/sensor_task.c) · [모터 제어](Core/Src/ap/task/motor_control_task/motor_control_task.c)
+
+**Notion:** [프로젝트 상세 및 PDF](https://app.notion.com/p/4315d7e0a4f081db81f5d57d8b3ff25f) · [전체 포트폴리오](https://app.notion.com/p/4315d7e0a4f0806fae59e16c27ac04a9)  
+**검증 자료:** [상세 기록](docs/results/verification.md) · [빌드 가이드](docs/build.md)
+
 ## 1. Demo
 
 ![실제 제작한 4WD RC카](docs/images/smart-car.png)
